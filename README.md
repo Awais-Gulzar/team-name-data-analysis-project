@@ -1,2 +1,4 @@
 # team-name-data-analysis-project
-print "analysing data"
+data analytics workflow
+collecting data
+clean the data'etc
